@@ -1,0 +1,22 @@
+cell_type,adjacent_normal,tumor,tumor_%,normal_%
+T cells,1010,310,29.1,25.6
+Monocytes,537,252,23.6,13.6
+Epithelial cells,321,190,17.8,8.2
+Macrophages,732,179,16.8,18.6
+ILC,165,78,7.3,4.2
+Plasma cells,245,20,1.9,6.2
+B cells,122,18,1.7,3.1
+Fibroblasts,51,4,0.4,1.3
+Mast cells,196,3,0.3,5.0
+pDC,1,3,0.3,0.0
+Myelocytes,5,2,0.2,0.1
+DC,49,2,0.2,1.2
+Cycling cells,4,2,0.2,0.1
+Endothelial cells,468,1,0.1,11.9
+Double-positive thymocytes,9,1,0.1,0.2
+HSC/MPP,4,1,0.1,0.1
+Double-negative thymocytes,5,0,0.0,0.1
+Granulocytes,1,0,0.0,0.0
+Erythroid,11,0,0.0,0.3
+Monocyte precursor,1,0,0.0,0.0
+Megakaryocytes/platelets,1,0,0.0,0.0
