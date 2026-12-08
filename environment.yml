@@ -1,13 +1,16 @@
-# Reproducible environment for the GSE155698 PDAC single-cell analysis.
+# Reproducible environment for:
+# CD8 T-Cell Exhaustion in the PDAC Tumor Microenvironment
 #
+# Create environment:
 #   micromamba create -f environment.yml
-#   micromamba activate pdac-gse155698
-#   python -m ipykernel install --user --name pdac-gse155698 \
-#          --display-name "Python (pdac-gse155698)"
 #
-# Versions are the ones the delivered notebook was executed with. If the solver
-# cannot satisfy them on your platform, relax the patch component (e.g.
-# `scanpy=1.11` instead of `scanpy=1.11.1`) before relaxing anything else.
+# Activate:
+#   micromamba activate pdac-gse155698
+#
+# Optional Jupyter kernel:
+#   python -m ipykernel install --user \
+#       --name pdac-gse155698 \
+#       --display-name "Python (pdac-gse155698)"
 
 name: pdac-gse155698
 
@@ -16,39 +19,39 @@ channels:
   - bioconda
 
 dependencies:
-  - python=3.13
-  - pip
+  - python=3.12
 
-  # --- core scientific stack ---
-  - numpy=2.4
-  - pandas=2.2
-  - scipy=1.17
-  - matplotlib-base=3.10
-  - seaborn=0.13
+  # Core scientific stack
+  - numpy
+  - pandas
+  - scipy
 
-  # --- single-cell ---
+  # Visualization
+  - matplotlib
+  - seaborn
+  - plotnine
+
+  # Single-cell analysis
   - scanpy=1.11.1
   - anndata=0.11.4
-  - leidenalg=0.11
-  - python-igraph=1.0
+  - leidenalg
+  - python-igraph
+
+  # Gene set enrichment
   - gseapy=1.1.11
 
-  # --- plotting backend required by liana's dotplot ---
-  - plotnine=0.15
-
-  # --- notebook execution / rendering (needed by `quarto render`) ---
+  # Notebook support
   - ipykernel
   - jupyter_client
   - nbclient
   - nbformat
   - nbconvert
 
-  # --- misc runtime deps used directly by the notebook ---
+  # Data handling
   - requests
   - h5py
 
-  # Not packaged on conda-forge/bioconda at these versions; installed with pip
-  # into the same environment.
+  - pip
   - pip:
       - celltypist==1.7.1
       - liana==1.10.0
